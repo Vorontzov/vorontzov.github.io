@@ -1,0 +1,14 @@
+# Crawling preferences for the Japandi Chronicles editorial preview.
+# Regular search crawlers may fetch the pages to process their noindex tags.
+User-agent: *
+Allow: /
+
+# AI training, AI search and data collection crawlers.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: CCBot
+Disallow: /japandi-chronicles/
+Disallow: /japandi-chronicles$
